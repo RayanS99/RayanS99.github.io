@@ -239,6 +239,8 @@ a { color: inherit; text-decoration: none; }
 .stats-grid .stat:nth-child(3) { transition-delay: .16s; }
 .stats-grid .stat:nth-child(5) { transition-delay: .08s; }
 .stats-grid .stat:nth-child(6) { transition-delay: .16s; }
+.stats-grid .stat:nth-child(8) { transition-delay: .08s; }
+.stats-grid .stat:nth-child(9) { transition-delay: .16s; }
 
 /* ============ Career (horizontal pin) ============ */
 .career { position: relative; background: var(--light); color: var(--ink); }
@@ -363,6 +365,9 @@ a { color: inherit; text-decoration: none; }
   color: #a1a1a6;
 }
 .s-big { font-size: 2.6rem; font-weight: 800; letter-spacing: -.04em; color: #fff; }
+.s-link { transition: border-color .3s, transform .5s var(--ease), opacity 1s var(--ease); }
+.s-link:hover { border-color: rgba(255, 255, 255, .35); transform: translateY(-4px); }
+.s-cta { margin-top: auto; padding-top: .4rem; color: var(--blue); font-weight: 600; }
 .spotlight-photo {
   width: min(520px, 90vw);
   margin: 4rem auto 0;
