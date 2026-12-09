@@ -302,6 +302,29 @@ a { color: inherit; text-decoration: none; }
 .edu-list strong { display: block; font-size: 1.15rem; }
 .edu-list span { color: #a1a1a6; font-size: .95rem; }
 
+/* Photo cards in the career track */
+.photo-card {
+  flex: 0 0 auto;
+  align-self: center;
+  height: 460px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  position: relative;
+  background: #ddd;
+  box-shadow: 0 2px 30px rgba(0, 0, 0, .05);
+}
+.photo-card.photo-wide { aspect-ratio: 4 / 3; }
+.photo-card.photo-tall { aspect-ratio: 3 / 4; }
+.photo-card img { width: 100%; height: 100%; object-fit: cover; }
+.photo-card figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 2.5rem 1.6rem 1.3rem;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .65));
+  color: #fff;
+  font-weight: 600;
+}
+
 /* ============ Spotlight ============ */
 .spotlight {
   padding: 24vh 0 20vh;
@@ -323,7 +346,7 @@ a { color: inherit; text-decoration: none; }
   color: #a1a1a6;
 }
 .spotlight-cards {
-  margin-top: 5rem;
+  margin-top: 4rem;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.25rem;
@@ -340,6 +363,15 @@ a { color: inherit; text-decoration: none; }
   color: #a1a1a6;
 }
 .s-big { font-size: 2.6rem; font-weight: 800; letter-spacing: -.04em; color: #fff; }
+.spotlight-photo {
+  width: min(520px, 90vw);
+  margin: 4rem auto 0;
+  border-radius: 36px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .1);
+  box-shadow: 0 40px 120px rgba(79, 140, 255, .25);
+}
+.spotlight-photo img { width: 100%; height: auto; }
 
 /* ============ Life (bento) ============ */
 .life { background: var(--light); color: var(--ink); padding: 18vh 0; }
@@ -474,6 +506,7 @@ a { color: inherit; text-decoration: none; }
   .tile-tkd { grid-row: span 2; }
   .job-card { min-height: 0; padding: 1.8rem; }
   .job-card h3 { font-size: 2rem; }
+  .photo-card { height: min(380px, 55vh); }
 }
 
 /* Respect reduced motion */
